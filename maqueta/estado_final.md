@@ -12,6 +12,7 @@ Mini arcade de Snake de SED Grupo 23 (UPM ETSIDI, defensa en enero de 2027). STM
 ### Material
 
 | Ref. | Componente | Nota |
+
 | MCU | STM32F411E-DISCO (STM32F411VET6) | En CubeMX: STM32F411VETx |
 | Matriz | WS2812B 16x16 flexible | 8 cables: par central rojo/blanco, conector DIN (rojo, blanco, verde) |
 | LCD | 1602 con modulo I2C PCF8574 | Direccion I2C **0x27** (0x4E en HAL) |
@@ -30,6 +31,7 @@ Mini arcade de Snake de SED Grupo 23 (UPM ETSIDI, defensa en enero de 2027). STM
 ### Pines de la Discovery (confirmados en el .ioc)
 
 | Funcion | Pin | Periferico |
+
 | DIN matriz | PE9 | TIM1_CH1 + DMA |
 | Zumbador | PB0 | TIM3_CH3 PWM |
 | Joystick VRx / VRy | PA1 / PA2 | ADC1_IN1 / ADC1_IN2 |
@@ -41,6 +43,7 @@ Mini arcade de Snake de SED Grupo 23 (UPM ETSIDI, defensa en enero de 2027). STM
 ### Reloj y timers
 
 | Ajuste | Valor |
+
 | HSE | 8 MHz, PLL /M 4, xN 96, /P 2 |
 | SYSCLK / HCLK | 96 MHz |
 | APB1 / APB1 timers | 48 / 96 MHz |
@@ -57,7 +60,7 @@ STM32CubeIDE 2.2.0 con STM32CubeMX aparte (desde CubeIDE 2.0 la configuracion de
 ## 2. Planos finales
 
 | Fichero | Que es | Estado |
-| --- | --- | --- |
+
 | `planos_snake.pdf` | Planos normalizados de las piezas impresas: SNK-00 conjunto y lista de piezas, SNK-01 cuerpo, SNK-02 tapa, SNK-03 marco, SNK-04 torre del joystick, SNK-05 torre de pulsador, SNK-06 boton, SNK-07 pinza | Final (revisados el 26-12-2026) |
 | `esquema_snake_v2.pdf` | Esquema electrico completo, blanco y negro | Final |
 | `placa_snake_dibujo.pdf` | Placa perforada tal como esta soldada: vista por detras (cables) y por arriba (componentes), a partir del dibujo de Ian | Final, con la nota de las letras del apartado 3 |
@@ -82,7 +85,7 @@ Fase 6: diagnostico con el programa en marcha.
 ### Resultados (a 21-12-2026)
 
 | Funcion | Estado |
-| --- | --- |
+
 | Alimentacion e interruptor | Funciona |
 | LCD | Funciona, direccion I2C 0x27 |
 | Botones A y B | Funcionan (tras activar la pull-up) |
@@ -99,7 +102,7 @@ Con la funcion `xy()` original (zigzag por filas) salio: rojo (0, 0) arriba a la
 ### Joystick en el montaje final
 
 | Eje en pantalla | Lectura |
-| --- | --- |
+
 | Horizontal (x, hacia la derecha) | VRy, PA2, tal cual |
 | Vertical (y, hacia abajo) | VRx, PA1, invertido: `4095 - lectura` |
 
