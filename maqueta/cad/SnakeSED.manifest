@@ -1,0 +1,10 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"author": "SED Grupo 23",
+	"description": {
+		"": "Modelo completo del Snake arcade: carcasa, pantalla, electronica, tornillos y cables"
+	},
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}
