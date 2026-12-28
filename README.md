@@ -1,4 +1,4 @@
-#Serpiente SEDienta
+**Serpiente SEDienta**
 
 Mini maquina arcade del Snake hecha con una STM32F411E-DISCO: matriz LED WS2812B de 16x16 como pantalla, LCD 1602 para el marcador, joystick, dos botones y zumbador, todo dentro de una carcasa impresa en 3D. Trabajo de Sistemas Electronicos Digitales (SED), Grupo 23, UPM ETSIDI, curso 2026-2027.
 
