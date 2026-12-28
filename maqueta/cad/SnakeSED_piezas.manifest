@@ -1,0 +1,10 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"author": "SED Grupo 23",
+	"description": {
+		"": "Piezas impresas del Snake (marco de la matriz, soportes de pulsadores y joystick, tapa trasera) sobre el cuerpo v2, con tornillos y comprobacion de interferencias"
+	},
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}
